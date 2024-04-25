@@ -89,3 +89,12 @@ Deployment:Deploy the React Native mobile app to the respective app stores (e.g.
 Conclusion:
 
 Combining React Native and Django offers a powerful solution for building mobile applications with robust backend server functionality. By following the integration process outlined above and leveraging code examples, developers can create feature-rich mobile apps that leverage the strengths of both frameworks. With proper planning, development, and testing, React Native and Django enable the creation of high-quality mobile applications tailored to meet various user needs.
+
+
+https://www.youtube.com/watch?v=3-2fPBOF6KE
+
+https://medium.com/@arpitnearlearn/building-a-react-native-mobile-app-with-a-python-django-api-1ee497688e9
+
+https://crowdbotics.com/posts/blog/react-native-django-for-beginners/
+
+https://medium.com/@hassanabid/creating-react-native-apps-with-django-rest-api-59e8417865e9
